@@ -1,0 +1,8 @@
+[package]
+name = "task-relay"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "time", "signal"] }
+rusqlite = { version = "0.38", features = ["bundled"] }
